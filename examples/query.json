@@ -1,0 +1,13 @@
+{
+  "query": "Berapa lama pengiriman?",
+  "count": 1,
+  "results": [
+    {
+      "id": "example",
+      "text": "Standard delivery takes 3–5 business days after dispatch.",
+      "metadata": {"source": "examples/sample.md", "chunk_index": 1},
+      "distance": 0.0
+    }
+  ],
+  "prompt_for_llm": "Use the following context to answer the question..."
+}
